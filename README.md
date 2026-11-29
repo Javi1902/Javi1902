@@ -110,11 +110,13 @@ More websites, games and little experiments will find their way here as I keep l
   <img src="https://streak-stats.demolab.com?user=Javi1902&hide_border=true&background=0D1714&stroke=295747&ring=73D6B0&fire=E8C47A&currStreakNum=EAF2EC&sideNums=D7E7DE&currStreakLabel=9FE3C1&sideLabels=9DB2A5&dates=718579" />
 </p>
 
+
 ## 🌿 My GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Javi1902&bg_color=0D1714&color=D7E7DE&line=5BC7A5&point=E8C47A&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Javi1902&bg_color=0D1714&color=D7E7DE&line=5BC7A5&point=E8C47A&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" width="100%" alt="Javier's GitHub Activity Graph" />
 </p>
+
 
 ## 🌱 Contributions
 
