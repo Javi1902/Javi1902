@@ -12,10 +12,9 @@
 
 ---
 
-## Hey, I'm Javier 👋
+## About mee
 
-I enjoy building websites, experimenting with new technologies, creating games and occasionally coming up with projects that probably started as random thoughts.
-
+I enjoy building websites, learning new things and sometimes i do fun games.
 Most of the things here are personal projects. Some are experiments, some are bigger ideas, and all of them are part of my journey.
 
 - Currently learning JavaScript to implement that with my projects (so they aren't boring)
@@ -25,19 +24,19 @@ Most of the things here are personal projects. Some are experiments, some are bi
 
 **My creations**
 
-## 🛠️ Technologies & Tools
+## What i know and use
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,neovim&theme=dark" />
 </p>
 
-## ✨ Things I've Built
+## Some projects i did
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔊 CHbuttons</h3>
+<h3>CHbuttons</h3>
 
 A soundboard and music playground where you can listen to music and play funny sound effects.
 
@@ -45,7 +44,7 @@ A fun little project that brings together web development and music, made for my
 
 **Warning:** This project was made with ai, because i don't know how to make big projects like that yet :(
 
-**Focus:** Front-end development and audio embeds.
+**Focus:** Audio embeds and a way to use funny sound buttons in a simple website
 
 <p>
 <a href="https://javi1902.github.io/chbuttons/">↗ Live Demo</a> ·
@@ -55,7 +54,7 @@ A fun little project that brings together web development and music, made for my
 </td>
 <td width="50%" valign="top">
 
-<h3>🎮 Tengue Clicker — RECODE</h3>
+<h3>Tengue Clicker — RECODE</h3>
 
 A complete rebuild of my clicker game, created from scratch.
 
@@ -73,13 +72,13 @@ An ongoing experiment in game logic, upgrades, progression and interactive mecha
 <tr>
 <td width="50%" valign="top">
 
-<h3>🏆 Premios Pistón</h3>
+<h3> Premios Pistón</h3>
 
-A custom awards website created for my classmates.
+A custom awards website created for my classmates.(and me)
 
-Features different award categories and a dedicated website for the event.
+This is a dedicated website for it, there are many categories and in each one are different nominees.
 
-**Built with:** HTML · CSS · JavaScript
+**Built with:** HTML · CSS · JavaScript (for a searchbox :p)
 
 <p>
 <a href="https://ppsegunda.vercel.app/">↗ Live Demo</a> ·
@@ -89,17 +88,17 @@ Features different award categories and a dedicated website for the event.
 </td>
 <td width="50%" valign="top">
 
-<h3>🚧 More projects coming</h3>
+<h3>More projects coming</h3>
 
-There are always new ideas to experiment with.
+I will be thinking on more ideas and experiments to put in here.
 
-More websites, games and little experiments will find their way here as I keep learning and building.
+More websites, fun games and experiments will be in this box...
 
 </td>
 </tr>
 </table>
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=Javi1902&show_icons=true&hide_border=true&bg_color=0D1714&title_color=9FE3C1&icon_color=5BC7A5&text_color=D7E7DE&include_all_commits=true&rank_icon=github" />
@@ -111,14 +110,14 @@ More websites, games and little experiments will find their way here as I keep l
 </p>
 
 
-## 🌿 My GitHub Activity
+## My GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Javi1902&bg_color=0D1714&color=D7E7DE&line=5BC7A5&point=E8C47A&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" width="100%" alt="Javier's GitHub Activity Graph" />
 </p>
 
 
-## 🌱 Contributions
+## Contributions
 
 <p align="center">
   <img src="https://contribkit.app/user/Javi1902.svg" alt="GitHub Contributions" width="100%" />
@@ -127,7 +126,7 @@ More websites, games and little experiments will find their way here as I keep l
 ---
 
 <p align="center">
-  <i>Thanks for stopping by. Feel free to explore something I've built!</i>
+  <i>Thanks for stopping by. Try some of my websites!</i>
 </p>
 
 <p align="center">
