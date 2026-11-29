@@ -30,7 +30,7 @@ Most of the things here are personal projects. Some are experiments, some are bi
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,neovim&theme=dark" />
 </p>
 
-## Some projects i did
+## Some projects i did (and i am working on)
 
 <table>
 <tr>
