@@ -100,8 +100,6 @@ More websites, fun games and experiments will be in this box...
 
 ## GitHub Statistics
 
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Javi1902&show_icons=true&hide_border=true&bg_color=0D1714&title_color=9FE3C1&icon_color=5BC7A5&text_color=D7E7DE&include_all_commits=true&rank_icon=github" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javi1902&layout=compact&langs_count=6&hide_border=true&bg_color=0D1714&title_color=9FE3C1&text_color=D7E7DE" />
 </p>
 
