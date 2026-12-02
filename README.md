@@ -100,8 +100,11 @@ More websites, fun games and experiments will be in this box...
 
 ## GitHub Statistics
 
-  <img align="center" height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javi1902&layout=compact&langs_count=6&hide_border=true&bg_color=0D1714&title_color=9FE3C1&text_color=D7E7DE" />
+
+<p align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javi1902&layout=compact&langs_count=6&hide_border=true&bg_color=0D1714&title_color=9FE3C1&text_color=D7E7DE" />
 </p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Javi1902&hide_border=true&background=0D1714&stroke=295747&ring=73D6B0&fire=E8C47A&currStreakNum=EAF2EC&sideNums=D7E7DE&currStreakLabel=9FE3C1&sideLabels=9DB2A5&dates=718579" />
