@@ -102,7 +102,7 @@ More websites, fun games and experiments will be in this box...
 
 
 <p align="center">
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Javi1902&layout=compact&langs_count=3&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Javi1902&layout=compact&langs_count=3&theme=dark)
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=Javi1902&layout=compact&langs_count=3&theme=dark"/>
 </p>
 
 
