@@ -102,7 +102,7 @@ More websites, fun games and experiments will be in this box...
 
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javi1902&layout=compact&langs_count=6&hide_border=true&bg_color=0D1714&title_color=9FE3C1&text_color=D7E7DE" />
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Javi1902&layout=compact&langs_count=3&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=Javi1902&layout=compact&langs_count=3&theme=dark)
 </p>
 
 
